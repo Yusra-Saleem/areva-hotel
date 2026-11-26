@@ -1,61 +1,67 @@
-# Areva Hotel Reservations
+# Areva Hotel & Resort Booking System
 
-> Luxury hotel room booking and hospitality reservations web platform.
+> Enterprise hospitality web platform featuring interactive room booking, suite availability tracking, and luxury guest service workflows.
 
-## Overview
+## 1. System Overview
 
-Areva Hotel is a modern hospitality web platform enabling users to explore luxury accommodations, view real-time room availability, inspect amenity packages, and initiate bookings.
+Areva Hotel is a modern hospitality web platform engineered to deliver a seamless digital booking experience for boutique hotels and luxury resorts. Built with Next.js and TypeScript, the system handles dynamic room cataloging, amenity showcases, date-range availability calculations, and reservation requests.
 
-## Key Features
+## 2. Technical Architecture
 
-- Interactive suite and room catalog with high-resolution imagery
-- Date-range availability selection and pricing calculation
-- Comprehensive hotel amenities, dining, and spa showcase
-- Modern responsive layout with smooth transitions
+```
+[ User Booking Request ]
+        │
+        ▼
+[ Next.js Dynamic Booking Engine ]
+        │
+        ├──▶ [ Room Availability & Pricing Calculation ]
+        ├──▶ [ Amenities & Dining Showcase Matrix ]
+        └──▶ [ Reservation Dispatch & Confirmation State ]
+```
 
-## Architecture and Technology Stack
+### Technology Stack
+- **Framework:** Next.js (App Router, TypeScript)
+- **UI Architecture:** Tailwind CSS, PostCSS, Shadcn UI
+- **State Management:** React Context / Local State for Date Range and Room Selection
+- **Quality Standards:** ESLint, Prettier, TypeScript strict mode
 
-- **Core Technologies:** Next.js, React, TypeScript, Tailwind CSS, Shadcn UI
-- **Author:** Yusra Saleem
-- **Portfolio:** [yusrasaleem.dev](https://yusrasaleem.dev)
+## 3. Core Functional Capabilities
 
-## Getting Started
+- **Interactive Room Catalog:** High-resolution presentation of executive suites, deluxe rooms, and villas with detailed square-footage, bed arrangements, and amenities.
+- **Dynamic Date & Pricing Engine:** Real-time tariff calculation based on guest count, duration of stay, and seasonal package selections.
+- **Comprehensive Hospitality Portal:** Dedicated sections for resort dining, wellness spa treatments, conference facilities, and curated local excursions.
+- **Mobile-First Experience:** Flawless responsive navigation and form inputs tailored for high-conversion mobile bookings.
 
-### Prerequisites
+## 4. Directory Structure
 
-Ensure you have the required runtime environment installed for this repository:
-- Node.js (v18+) for JavaScript/TypeScript projects
-- Python (3.10+) for Python services and agent workflows
+```
+areva-hotel/
+├── src/
+│   ├── app/                  # Application routing and view layers
+│   ├── components/           # Room cards, booking modals, and navigation
+│   └── lib/                  # Helper utilities and date formatters
+├── public/                   # Hotel imagery, floorplans, and assets
+├── components.json           # Shadcn component configuration
+├── tailwind.config.ts        # Luxury hospitality color palette and typography
+└── package.json              # Build configurations
+```
 
-### Installation
+## 5. Getting Started
 
-Clone the repository to your local machine:
+### Local Setup
 
 ```bash
 git clone https://github.com/Yusra-Saleem/areva-hotel.git
 cd areva-hotel
-```
 
-Install dependencies:
-
-```bash
-# For Node / Next.js projects
 npm install
-
-# For Python projects
-pip install -r requirements.txt
-```
-
-### Running Locally
-
-```bash
-# Start local development server
 npm run dev
-
-# Or for Python entry points
-python main.py
 ```
 
-## License
+Visit [http://localhost:3000](http://localhost:3000) to view the live reservation portal.
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for complete details.
+## 6. Author and License
+
+- **Author:** Yusra Saleem
+- **Portfolio:** [yusrasaleem.dev](https://yusrasaleem.dev)
+- **License:** Licensed under the [MIT License](LICENSE).
