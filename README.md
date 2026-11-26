@@ -48,8 +48,6 @@ areva-hotel/
 
 ## 5. Getting Started
 
-### Local Setup
-
 ```bash
 git clone https://github.com/Yusra-Saleem/areva-hotel.git
 cd areva-hotel
@@ -58,7 +56,7 @@ npm install
 npm run dev
 ```
 
-Visit [http://localhost:3000](http://localhost:3000) to view the live reservation portal.
+Visit [http://localhost:3000](http://localhost:3000).
 
 ## 6. Author and License
 
